@@ -1,42 +1,39 @@
-# Hey, I'm Abdulrahman 👋
+# Hi, I’m Abdulrahim 👋
 
-I enjoy building things that people can see, touch, and interact with.
+I build web 🌐 and mobile 📱 applications, and I also explore how AI 🤖 can be used inside real products.
 
-Most of my work lives on the frontend, where I build web and mobile applications with **React**, **Next.js**, **React Native**, and **Expo**. But I’m equally curious about what happens behind the interface — from training NLP and computer vision models with **PyTorch** to exploring how AI can make products more useful.
+Most of my work is on the frontend using **React ⚛️**, **Next.js ▲**, **React Native 📱**, **Expo 🚀**, and also **Vue 🟢**, **HTML 📄**, and **CSS 🎨**. I focus on building interfaces that are clean, responsive, and actually usable.
 
-What excites me most is turning ideas into real products: starting from a sketch 🎨, designing the experience 🧩, writing the code 💻, solving problems 🧠, and watching people actually use it 🚀.
+I also work with AI 🤖 and backend systems ⚙️. I’ve trained models using **PyTorch 🔥** for NLP 🧠 and computer vision 👁️, and I’m currently improving my understanding of backend architecture 🏗️ and system design. I already know the basics of backend development and I’m actively growing that skill.
 
-Right now, I’m building **Crems** 🧴, an e-commerce platform for skincare products, while exploring computer vision 👁️, game development 🎮 with Unity, and AI-powered applications 🤖.
+Right now, I’m building **Crems 🧴**, an e-commerce platform for skincare products, while also exploring game development 🎮 with Unity and AI-powered applications 🤖.
 
 ---
 
-## 🧭 Things I Enjoy Working On
+## Things I work on 🧭
 
-* 🖥️ Frontend engineering
-* 📱 Mobile applications
-* 🤖 Artificial intelligence
-* 👁️ Computer vision
-* 🎨 Product design
+* 🖥️ Frontend development
+* 📱 Mobile apps
+* 🤖 AI / Machine learning
+* ⚙️ Backend systems (learning & improving)
 * 🎮 Game development
 
 ---
 
-## 🛠️ Tech I Use
+## Tech I use 🛠️
 
-**Frontend:** ⚛️ React · Next.js · React Native · Expo · TypeScript · JavaScript · Tailwind CSS
+**Frontend:** ⚛️ React · ▲ Next.js · 📱 React Native · 🚀 Expo · 🟢 Vue · 📄 HTML · 🎨 CSS · TypeScript · JavaScript · Tailwind CSS
 
-**AI/ML:** 🧠 Python · PyTorch · Transformers · NLP · Computer Vision
+**AI/ML:** 🧠 Python · 🔥 PyTorch · 🤖 NLP · 👁️ Computer Vision · Transformers
 
-**Tools:** 🔧 Git · Firebase · Node.js · Cursor · Figma
+**Backend & Tools:** 🟡 Node.js · 🔥 Firebase · 🔗 REST APIs · 🐙 Git · ⚡ Cursor · 🎨 Figma
+
+**Build Tools:** ⚙️ Vite · 🧰 Webpack · 📦 npm · 📦 pnpm
 
 ---
 
-## 📚 Currently Learning
+## What I’m learning 📚
 
-* 👁️ Real-time computer vision systems
-* 🏗️ Scalable frontend architecture
+* 🏗️ System design and backend architecture
+* ⚙️ Building scalable backend systems
 * 🎮 Game development with Unity
-
----
-
-> I like building products, exploring new technologies, and learning by creating.
